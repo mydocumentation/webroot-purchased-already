@@ -1,20 +1,20 @@
 # Webroot Download Already Purchased and Find the Steps to Bring Existing Protection to Fresh Installation
 
-\<p align="center">
-&#x20; \<a href="[https://www.webroot.com/in/en/redownloads/](https://www.webroot.com/in/en/redownloads/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/GET%20STARTED%20WITH%20WEBROOT-00A86B?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/GET%20STARTED%20WITH%20WEBROOT-00A86B?style=for-the-badge\&logo=shield\&logoColor=white)" alt="Get Started with Webroot" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.webroot.com/in/en/redownloads/" target="_blank">
+    <img src="https://img.shields.io/badge/GET_STARTED_WITH_WEBROOT-00A86B?style=for-the-badge&logo=shield&logoColor=white" alt="Get Started with Webroot">
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \*\*Your guide to reinstalling Webroot protection using an existing purchase.\*\*
-\</p>
+<p align="center">
+  <strong>Your guide to reinstalling Webroot protection using an existing purchase.</strong>
+</p>
 
-\<p align="center">
-&#x20; ![Download Guide]\([https://img.shields.io/badge/DOWNLOAD-GUIDE-087E55?style=flat-square](https://img.shields.io/badge/DOWNLOAD-GUIDE-087E55?style=flat-square))
-&#x20; ![Installation Help]\([https://img.shields.io/badge/INSTALLATION-HELP-2563EB?style=flat-square](https://img.shields.io/badge/INSTALLATION-HELP-2563EB?style=flat-square))
-&#x20; ![Existing Purchase]\([https://img.shields.io/badge/EXISTING-PURCHASE-7C3AED?style=flat-square](https://img.shields.io/badge/EXISTING-PURCHASE-7C3AED?style=flat-square))
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/DOWNLOAD-GUIDE-087E55?style=flat-square">
+  <img src="https://img.shields.io/badge/INSTALLATION-HELP-2563EB?style=flat-square">
+  <img src="https://img.shields.io/badge/EXISTING-PURCHASE-7C3AED?style=flat-square">
+</p>
 
 ---
 
