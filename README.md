@@ -209,6 +209,8 @@ Verify your keycode and subscription information. If the issue remains unresolve
 
 ---
 
-\<p align="center">   \<a href="[https://www.webroot.com/in/en/redownloads/](https://www.webroot.com/in/en/redownloads/)">     \<img src="[https://img.shields.io/badge/GET%20STARTED%20WITH%20WEBROOT-00A86B?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/GET%20STARTED%20WITH%20WEBROOT-00A86B?style=for-the-badge\&logo=shield\&logoColor=white)" alt="Get Started with Webroot" />   \</a> \</p>
-
-**Disclaimer:** This README is an independent informational guide. It is not an official Webroot website and is not affiliated with, endorsed by, or operated by Webroot. All product names and trademarks belong to their respective owners.
+<p align="center">
+  <a href="https://www.webroot.com/in/en/redownloads/" target="_blank">
+    <img src="https://img.shields.io/badge/GET_STARTED_WITH_WEBROOT-00A86B?style=for-the-badge&logo=shield&logoColor=white" alt="Get Started with Webroot">
+  </a>
+</p>
